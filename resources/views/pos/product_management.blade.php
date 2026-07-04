@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" >
     <meta name="viewport" content="width=device-width, initial-scale=1.0" >
-    <title>မသီတာပြုံး - ကုန်ပစ္စည်းများ </title>
+    <title>MSH Team - ကုန်ပစ္စည်းများ </title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="icon" type="image" href="{{ asset('img/logo.jpg') }}">
+<link rel="icon" type="image" href="{{ asset('img/msh.jpg') }}">
  {{-- <link rel="stylesheet" href="product_management.css"> --}}
      <link href="{{ asset('css/product_management.css') }}" rel="stylesheet">
      
@@ -22,11 +22,11 @@
             <div class="col-md-2 sidebar d-flex flex-column justify-content-between p-3">
                 <div>
                     <div class="d-flex flex-column align-items-center justify-content-center mt-3">
-                        <img src="{{ asset('img/logo.jpg') }}" alt="Logo" class="rounded-circle"
+                        <img src="{{ asset('img/msh.jpg') }}" alt="Logo" class="rounded-circle"
                             style="width: 56px; height: 56px; object-fit: cover;">
                         
                         <h5 class="fw-bold text-white p-3 mb-2" style="border-bottom: 1px solid #1e293b; width: 100%; text-align: center;">
-                            မသီတာပြုံး
+                            MSH Team
                         </h5>
                     </div>
 
@@ -157,10 +157,10 @@
                                     <th>ကုဒ်အမှတ်</th>
                                     <th>ပစ္စည်းအမည်</th>
                                     <th>အမျိုးအစား</th>
-                                    <th>Home Cost</th>
-                                    <th>Home Price</th>
-                                    <th>Shop Cost</th>
-                                    <th>Shop Price</th>
+                                    <th>အိမ်(၀ယ်ဈေး)</th>
+                                    <th>အိမ်(ရောင်းဈေး)</th>
+                                    <th>ဆိုင်(၀ယ်ဈေး)</th>
+                                    <th>ဆိုင်(ရောင်းဈေး)</th>
                                     <th>လက်ကျန်</th>
                                     <th>အခြေအနေ</th>
                                     <th>လုပ်ဆောင်ချက်</th>
@@ -287,7 +287,7 @@
                             </div>
 
                             <div class="col-md-6">
-                                <label class="form-label small fw-medium text-muted">Home Cost *</label>
+                                <label class="form-label small fw-medium text-muted">အိမ်(၀ယ်ဈေး) *</label>
                                 <div class="input-group">
                                     <span class="input-group-text bg-light" style="font-size: 14px"> ကျပ် </span>
                                     <input type="number" class="form-control" id="add_prod_home_cost" name="home_cost" placeholder="၀" value="{{ old('home_cost') }}" required style="font-size: 16px" step="1" min="0">
@@ -295,7 +295,7 @@
                             </div>
 
                             <div class="col-md-6">
-                                <label class="form-label small fw-medium text-muted">Home Price *</label>
+                                <label class="form-label small fw-medium text-muted">အိမ်(ရောင်းဈေး) *</label>
                                 <div class="input-group">
                                     <span class="input-group-text bg-light" style="font-size: 14px"> ကျပ် </span>
                                     <input type="number" class="form-control" id="add_prod_home_price" name="home_price" placeholder="၀" value="{{ old('home_price') }}" required style="font-size: 16px" step="1">
@@ -303,7 +303,7 @@
                             </div>
 
                             <div class="col-md-6">
-                                <label class="form-label small fw-medium text-muted">Shop Cost *</label>
+                                <label class="form-label small fw-medium text-muted">ဆိုင်(၀ယ်ဈေး) *</label>
                                 <div class="input-group">
                                     <span class="input-group-text bg-light" style="font-size: 14px"> ကျပ် </span>
                                     <input type="number" class="form-control" id="add_prod_shop_cost" name="shop_cost" placeholder="၀" value="{{ old('shop_cost') }}" required style="font-size: 16px" step="1">
@@ -311,7 +311,7 @@
                             </div>
 
                             <div class="col-md-6">
-                                <label class="form-label small fw-medium text-muted">Shop Price *</label>
+                                <label class="form-label small fw-medium text-muted">ဆိုင်(ရောင်းဈေး) *</label>
                                 <div class="input-group">
                                     <span class="input-group-text bg-light" style="font-size: 14px"> ကျပ် </span>
                                     <input type="number" class="form-control" id="add_prod_shop_price" name="shop_price" placeholder="၀" value="{{ old('shop_price') }}" required style="font-size: 16px" step="1">
@@ -393,7 +393,7 @@
                             </div>
 
                             <div class="col-md-6">
-                                <label class="form-label small fw-medium text-muted">Home Cost *</label>
+                                <label class="form-label small fw-medium text-muted">အိမ်(၀ယ်ဈေး) *</label>
                                 <div class="input-group">
                                     <span class="input-group-text bg-light" style="font-size: 14px"> ကျပ် </span>
                                     <input type="number" class="form-control" id="edit_prod_home_cost" name="home_cost" value="{{ old('home_cost') }}" required style="font-size: 16px" step="1" min="0">
@@ -401,7 +401,7 @@
                             </div>
 
                             <div class="col-md-6">
-                                <label class="form-label small fw-medium text-muted">Home Price *</label>
+                                <label class="form-label small fw-medium text-muted">အိမ်(ရောင်းဈေး) *</label>
                                 <div class="input-group">
                                     <span class="input-group-text bg-light" style="font-size: 14px"> ကျပ် </span>
                                     <input type="number" class="form-control" id="edit_prod_home_price" name="home_price" value="{{ old('home_price') }}" required style="font-size: 16px" step="1">
@@ -409,7 +409,7 @@
                             </div>
 
                             <div class="col-md-6">
-                                <label class="form-label small fw-medium text-muted">Shop Cost *</label>
+                                <label class="form-label small fw-medium text-muted">ဆိုင်(၀ယ်ဈေး) *</label>
                                 <div class="input-group">
                                     <span class="input-group-text bg-light" style="font-size: 14px"> ကျပ် </span>
                                     <input type="number" class="form-control" id="edit_prod_shop_cost" name="shop_cost" value="{{ old('shop_cost') }}" required style="font-size: 16px" step="1">
@@ -417,7 +417,7 @@
                             </div>
 
                             <div class="col-md-6">
-                                <label class="form-label small fw-medium text-muted">Shop Price *</label>
+                                <label class="form-label small fw-medium text-muted">ဆိုင်(ရောင်းဈေး) *</label>
                                 <div class="input-group">
                                     <span class="input-group-text bg-light" style="font-size: 14px"> ကျပ် </span>
                                     <input type="number" class="form-control" id="edit_prod_shop_price" name="shop_price" value="{{ old('shop_price') }}" required style="font-size: 16px" step="1">

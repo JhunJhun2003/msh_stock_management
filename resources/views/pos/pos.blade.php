@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>မသီတာပြုံး - အရောင်း</title>
+    <title>MSH Team - အရောင်း</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
-    <link rel="icon" type="image" href="{{ asset('img/logo.jpg') }}">
+    <link rel="icon" type="image" href="{{ asset('img/msh.jpg') }}">
     {{-- <link rel="stylesheet" href="pos.css"> --}}
     <link href="{{ asset('css/pos.css') }}" rel="stylesheet">
     <meta name="csrf-token" content="{{ csrf_token() }}">
@@ -17,7 +17,7 @@
 <body>
     <div id="paySlipArea">
         <div class="text-center">
-            <h5 class="fw-bold mb-0">မသီတာပြုံး</h5>
+            <h5 class="fw-bold mb-0">MSH Team</h5>
             <h3 class="fw-bold mb-0">မုန့်မျိုးစုံရောင်းဝယ်ရေး</h3>
             <p class="small mb-1"> 
                 ရန်ပယ်စျေး၊ မကွေး <br>
@@ -87,12 +87,12 @@
             <div class="col-md-2 sidebar d-flex flex-column justify-content-between p-3">
                 <div>
                     <div class="d-flex flex-column align-items-center justify-content-center mt-3">
-                        <img src="{{ asset('img/logo.jpg') }}" alt="Logo" class="rounded-circle"
+                        <img src="{{ asset('img/msh.jpg') }}" alt="Logo" class="rounded-circle"
                             style="width: 56px; height: 56px; object-fit: cover;">
 
                         <h5 class="fw-bold text-white p-3 mb-2"
                             style="border-bottom: 1px solid #1e293b; width: 100%; text-align: center;">
-                            မသီတာပြုံး
+                            MSH Team
                         </h5>
                     </div>
 
@@ -412,7 +412,7 @@
                                 <div class="text-center p-3 border rounded-3 bg-light mb-3">
                                     <i class="bi bi-qr-code-scan display-4 text-primary d-block mb-2"></i>
                                     <span class="fw-bold d-block small">KPay QR ကုဒ်ကို စကန်ဖတ်ပါ</span>
-                                    <span class="text-muted small" style="font-size: 14px">မသီတာပြုံး</span>
+                                    <span class="text-muted small" style="font-size: 14px">MSH Team</span>
                                 </div>
 
                                 <div class="mb-4">

@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>မသီတာပြုံး - ရောင်းချမှုမှတ်တမ်း</title>
+    <title>MSH Team - ရောင်းချမှုမှတ်တမ်း</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
-    <link rel="icon" type="image" href="{{ asset('img/logo.jpg') }}">
+    <link rel="icon" type="image" href="{{ asset('img/msh.jpg') }}">
     <link href="{{ asset('css/sale_history.css') }}" rel="stylesheet">
 
 </head>
@@ -20,12 +20,12 @@
             <div class="col-md-2 sidebar d-flex flex-column justify-content-between p-3">
                 <div>
                     <div class="d-flex flex-column align-items-center justify-content-center mt-3">
-                        <img src="{{ asset('img/logo.jpg') }}" alt="Logo" class="rounded-circle"
+                        <img src="{{ asset('img/msh.jpg') }}" alt="Logo" class="rounded-circle"
                             style="width: 56px; height: 56px; object-fit: cover;">
 
                         <h5 class="fw-bold text-white p-3 mb-2"
                             style="border-bottom: 1px solid #1e293b; width: 100%; text-align: center;">
-                            မသီတာပြုံး
+                            MSH Team
                         </h5>
                     </div>
 
@@ -208,7 +208,7 @@
                     <!-- Receipt Slip Container -->
                     <div id="receiptSlipArea" style="font-family: monospace;">
                         <div class="text-center">
-                            <h5 class="fw-bold mb-2">မသီတာပြုံး </h5>
+                            <h5 class="fw-bold mb-2">MSH Team </h5>
                             <h3 class="fw-bold mb-2">မုန့်မျိုးစုံရောင်းဝယ်ရေး </h3>
                             <p class="small mb-2">
                                 ရန်ပယ်စျေး၊ မကွေး <br>
